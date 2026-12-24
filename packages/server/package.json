@@ -21,7 +21,7 @@
     "typecheck": "tsc -p . --noEmit"
   },
   "dependencies": {
-    "axios": "^1.20.0",
+    "axios": "^1.22.0",
     "castv2-client": "^1.2.0",
     "class-transformer": "^0.5.1",
     "class-validator": "^0.14.4",
